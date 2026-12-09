@@ -10,7 +10,7 @@ export default function Home() {
           <div className="flex flex-col-reverse items-start gap-6 sm:flex-row">
             <div className="flex-1 space-y-4 text-zinc-600 dark:text-zinc-400">
               <p>
-                I&apos;m a fourth-year Ph.D. candidate advised by{' '}
+                I&apos;m a fifth-year Ph.D. candidate advised by{' '}
                 <a
                   className={LINK_CLASS}
                   href="https://web.stanford.edu/~jianq/"
